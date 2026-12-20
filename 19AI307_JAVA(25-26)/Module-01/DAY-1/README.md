@@ -27,8 +27,8 @@ To study and implement Java programming concepts involving data types, variables
 ```java
 /*
 Program to implement variables and Operators using Java
-Developed by: Gopikrishnan M
-RegisterNumber:  212223043001
+Developed by: Guru Prasath R
+RegisterNumber:  212223040053
 */
 ```
 
